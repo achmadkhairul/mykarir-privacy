@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – myKarir</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #F6F8FB;
+      color: #1E293B;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header {
+      background: #0B3B75;
+      color: #fff;
+      padding: 40px 24px 32px;
+      margin: 0 -16px 40px;
+      text-align: center;
+    }
+    header h1 { font-size: 28px; font-weight: 900; letter-spacing: -0.5px; }
+    header p  { margin-top: 8px; opacity: 0.75; font-size: 14px; }
+    h2 {
+      font-size: 17px;
+      font-weight: 800;
+      color: #0B3B75;
+      margin: 36px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #E2E8F0;
+    }
+    p  { margin-bottom: 12px; font-size: 15px; color: #334155; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; font-size: 15px; color: #334155; }
+    a  { color: #1D64B7; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 8px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+    .badge {
+      display: inline-block;
+      background: #EEF2FF;
+      color: #0B3B75;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .divider {
+      border: none;
+      border-top: 1px solid #E2E8F0;
+      margin: 40px 0 0;
+    }
+    footer { text-align: center; margin-top: 24px; font-size: 13px; color: #94A3B8; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>myKarir – Privacy Policy</h1>
+    <p>Terakhir diperbarui: 13 Mei 2025 &nbsp;·&nbsp; Last updated: May 13, 2025</p>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <span class="badge">Ringkasan Singkat</span>
+    <p>myKarir adalah aplikasi simulasi interview AI. <strong>Kami tidak memiliki server sendiri dan tidak menyimpan data pribadi kamu di luar perangkatmu.</strong> Rekaman suara kamu hanya dikirim ke OpenAI untuk ditranskripsi, lalu langsung dihapus dari perangkat. Semua data latihan tersimpan secara lokal di ponselmu.</p>
+  </div>
+
+  <!-- ── 1 ── -->
+  <h2>1. Informasi yang Kami Kumpulkan</h2>
+  <p>Kami hanya memproses data yang diperlukan untuk menjalankan fitur aplikasi:</p>
+  <ul>
+    <li><strong>Rekaman suara</strong> — direkam saat kamu menjawab pertanyaan interview. File audio bersifat sementara dan dikirim ke OpenAI Whisper API untuk transkripsi. File dihapus dari perangkat segera setelah transkripsi selesai.</li>
+    <li><strong>Transkripsi jawaban</strong> — hasil teks dari rekaman suara kamu, disimpan secara lokal di perangkat untuk ditampilkan sebagai feedback.</li>
+    <li><strong>Data profil pengguna</strong> — nama, preferensi posisi/industri yang kamu isi saat onboarding. Disimpan lokal di perangkat.</li>
+    <li><strong>Data sesi latihan</strong> — skor, durasi, jumlah sesi, dan riwayat latihan. Disimpan lokal di perangkat menggunakan SQLite.</li>
+    <li><strong>Preferensi aplikasi</strong> — notifikasi, pengaturan tampilan. Disimpan lokal.</li>
+  </ul>
+
+  <!-- ── 2 ── -->
+  <h2>2. Cara Kami Menggunakan Informasi</h2>
+  <ul>
+    <li>Mentranskripsi rekaman suara menjadi teks (via OpenAI Whisper)</li>
+    <li>Menganalisa jawaban dan menghasilkan feedback AI (via OpenAI GPT-4o-mini)</li>
+    <li>Menampilkan riwayat dan progres latihan di dalam aplikasi</li>
+    <li>Mengirim notifikasi pengingat latihan harian (jika diaktifkan)</li>
+  </ul>
+  <p>Kami <strong>tidak</strong> menggunakan datamu untuk iklan, tidak menjualnya kepada pihak ketiga, dan tidak membangun profil pengguna di server kami.</p>
+
+  <!-- ── 3 ── -->
+  <h2>3. Layanan Pihak Ketiga</h2>
+  <p>myKarir menggunakan <strong>OpenAI API</strong> untuk memproses rekaman suara dan menghasilkan feedback. Data yang dikirim ke OpenAI meliputi:</p>
+  <ul>
+    <li>File audio rekaman jawabanmu (untuk Whisper / transkripsi)</li>
+    <li>Teks transkripsi jawaban dan konteks posisi (untuk GPT / feedback)</li>
+  </ul>
+  <p>OpenAI memiliki kebijakan privasi sendiri. Per kebijakan API OpenAI, data yang dikirim melalui API tidak digunakan untuk melatih model mereka secara default. Silakan baca: <a href="https://openai.com/policies/privacy-policy" target="_blank">openai.com/policies/privacy-policy</a></p>
+  <p>Selain OpenAI, kami <strong>tidak menggunakan layanan analitik, iklan, atau pelacak pihak ketiga</strong> lainnya.</p>
+
+  <!-- ── 4 ── -->
+  <h2>4. Penyimpanan Data</h2>
+  <p>Semua data pengguna (profil, riwayat sesi, skor, preferensi) disimpan <strong>secara lokal di perangkatmu</strong> menggunakan SQLite dan SharedPreferences Android. Data ini tidak pernah dikirim ke server milik myKarir.</p>
+  <p>File audio bersifat sementara — dibuat saat rekaman, dikirim ke OpenAI, lalu dihapus. File tidak disimpan secara permanen di perangkat maupun di server kami.</p>
+
+  <!-- ── 5 ── -->
+  <h2>5. Izin Aplikasi (Permissions)</h2>
+  <ul>
+    <li><strong>RECORD_AUDIO</strong> — diperlukan untuk merekam jawaban interview kamu. Rekaman hanya dimulai saat kamu menekan tombol rekam.</li>
+    <li><strong>POST_NOTIFICATIONS</strong> — diperlukan untuk mengirim pengingat latihan harian (opsional, bisa dinonaktifkan).</li>
+    <li><strong>INTERNET</strong> — diperlukan untuk mengirim rekaman ke OpenAI dan menerima feedback AI.</li>
+  </ul>
+
+  <!-- ── 6 ── -->
+  <h2>6. Privasi Anak-Anak</h2>
+  <p>myKarir ditujukan untuk pengguna berusia <strong>17 tahun ke atas</strong>. Kami tidak secara sadar mengumpulkan data dari anak-anak di bawah usia 13 tahun. Jika kamu percaya bahwa anak di bawah umur telah menggunakan aplikasi ini, hubungi kami untuk penghapusan data.</p>
+
+  <!-- ── 7 ── -->
+  <h2>7. Keamanan Data</h2>
+  <p>Karena semua data disimpan lokal di perangkatmu, keamanannya bergantung pada keamanan perangkat Android kamu (enkripsi perangkat, kunci layar). Kami menyarankan untuk selalu menggunakan kunci layar pada perangkatmu.</p>
+  <p>Koneksi ke OpenAI API dilakukan melalui HTTPS (TLS) yang terenkripsi.</p>
+
+  <!-- ── 8 ── -->
+  <h2>8. Penghapusan Data</h2>
+  <p>Karena tidak ada akun atau server penyimpanan data oleh kami, kamu dapat menghapus seluruh data dengan cara:</p>
+  <ul>
+    <li>Menghapus aplikasi dari perangkatmu — semua data lokal akan terhapus otomatis</li>
+    <li>Menghapus data aplikasi melalui <em>Pengaturan → Aplikasi → myKarir → Hapus Data</em></li>
+  </ul>
+
+  <!-- ── 9 ── -->
+  <h2>9. Perubahan Kebijakan Privasi</h2>
+  <p>Jika terjadi perubahan material pada kebijakan ini, kami akan memperbarui tanggal "Terakhir diperbarui" di bagian atas halaman ini. Kami menyarankan untuk meninjau halaman ini secara berkala.</p>
+
+  <!-- ── 10 ── -->
+  <h2>10. Hubungi Kami</h2>
+  <p>Jika kamu memiliki pertanyaan mengenai kebijakan privasi ini, hubungi kami:</p>
+  <ul>
+    <li>Email: <a href="mailto:achmad.khairul@gmail.com">achmad.khairul@gmail.com</a></li>
+    <li>Aplikasi: myKarir (<code>com.mykarir.app</code>)</li>
+  </ul>
+
+  <hr class="divider" />
+
+  <!-- ── English Summary ── -->
+  <h2>English Summary</h2>
+  <div class="card">
+    <p><strong>myKarir</strong> is an AI-powered interview practice app for the Indonesian job market.</p>
+    <ul>
+      <li>We do <strong>not</strong> operate our own servers or store your personal data remotely.</li>
+      <li>Voice recordings are sent to <strong>OpenAI</strong> (Whisper API) for transcription only, then immediately deleted from your device.</li>
+      <li>AI feedback is generated via <strong>OpenAI GPT-4o-mini</strong>. No other third-party SDKs or analytics are used.</li>
+      <li>All practice history, scores, and preferences are stored <strong>locally on your device</strong> (SQLite + SharedPreferences).</li>
+      <li>We do not collect, sell, or share your personal data with any party other than OpenAI for the sole purpose of generating transcriptions and feedback.</li>
+      <li>To delete your data, simply uninstall the app.</li>
+    </ul>
+    <p style="margin-top:12px">Contact: <a href="mailto:achmad.khairul@gmail.com">achmad.khairul@gmail.com</a></p>
+  </div>
+
+  <footer>
+    <p>© 2025 myKarir · com.mykarir.app</p>
+  </footer>
+
+</div>
+</body>
+</html>
